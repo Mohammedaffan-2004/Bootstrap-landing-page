@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Page</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      integrity="sha384-tViUnnbYAV00FLIhhi3v/dWt3Jxw4gZQcNoSCxCIFNJVCx7/D55/wXsrNIRANwdD"
+      crossorigin="anonymous"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body style="font-family: syne">
+    <!--Navbar-->
+
+    <nav class="container navbar navbar-expand-lg px-5">
+      <a class="navbar-brand text-light px-5 fs-1" href="#">nexus</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navLinks"
+      >
+        <span class="navbar-toggler-icon" id="burger"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navLinks">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a
+              class="nav-link active text-light fs-5 text-light border border-light fs-5 py-2 px-4 rounded-pill"
+              href="#"
+              >Home</a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-light fs-5" href="#">Schedule</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-light fs-5" href="#">Speakers</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-light fs-5" href="#">Tickets</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-light fs-5" href="#">Venue</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-light fs-5" href="#">Sponsors</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!--Top section-->
+    <section class="container text-white py-5 mt-5">
+      <div class="container p-4" style="background-color: #111" id="top">
+        <div
+          class="d-flex justify-content-between flex-wrap text-uppercase small fw-bold mb-3 fs-6"
+        >
+          <div>October 15–17, 2052</div>
+          <div>Horizon Convention Center, TechCity, Utopolis</div>
+        </div>
+        <div class="row align-items-center">
+          <div class="col-lg-7">
+            <h1 class="display-1 fw-semibold text-white py-4">
+              Next-Gen AI<br />Summit
+            </h1>
+            <p class="text-light fs-4 mt-3">
+              Explore the cutting-edge innovations shaping the future of
+              artificial intelligence. <br />
+              Join global leaders and visionaries for two days of insights,
+              discussions, and breakthroughs.
+            </p>
+            <a
+              href="#"
+              class="btn btn-primary px-4 py-2 mt-5 rounded-pill fs-4"
+              style="
+                background: linear-gradient(#005eff, #0019a0);
+                border: none;
+              "
+            >
+              Early bird tickets
+              <i class="bi bi-arrow-up-right text-light"></i>
+            </a>
+          </div>
+          <div class="col-lg-5 d-none d-lg-block">
+            <img
+              src="assest/B1.svg"
+              alt=""
+              class="img-fluid"
+              style="max-height: 350px"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sponsor Logos -->
+    <section class="container my-5 mb-5">
+      <div class="icons d-flex justify-content-around flex-wrap m-5 g-2">
+        <img src="assest/Company logo.svg" alt="" />
+        <img src="assest/Vector.svg" alt="" />
+        <img src="assest/Company logo (1).svg" alt="" />
+        <img src="assest/Vector (2).svg" alt="" />
+        <img src="assest/gdff.svg" alt="" />
+      </div>
+    </section>
+
+    <!-- Info Cards Section -->
+    <div class="container mt-5">
+      <div class="row g-4 justify-content-between">
+        <div class="col-md-6">
+          <div
+            class="p-4 card h-100 text-white"
+            style="background-color: #2563eb; border-radius: 25px"
+          >
+            <h5 class="fw-bold display-4">Speakers</h5>
+
+            <div class="d-flex justify-content-around">
+              <div
+                class="bg-white d-inline-block rounded-circle text-center mb-3 mt-5"
+                style="
+                  width: 50px;
+                  height: 50px;
+                  color: #2563eb;
+                  line-height: 50px;
+                "
+              >
+                <i class="bi bi-arrow-up-right text-dark fs-3"></i>
+              </div>
+              <div>
+                <p class="mt-2 fs-5">
+                  Hear from global AI leaders,<br />
+                  researchers, and entrepreneurs <br />
+                  who are defining the future of <br />
+                  artificial intelligence.
+                </p>
+              </div>
+            </div>
+            <div class="d-flex align-items-center mt-3 flex-wrap">
+              <img
+                src="assest/Image.jpg"
+                class="rounded-circle mb-2"
+                style="width: 45px; height: 45px"
+              />
+              <img
+                src="assest/Image.svg"
+                class="rounded-circle mb-2"
+                style="width: 45px; height: 45px"
+              />
+              <img
+                src="assest/Image (1).svg"
+                class="rounded-circle mb-2"
+                style="width: 45px; height: 45px"
+              />
+              <img
+                src="assest/Image (2).svg"
+                class="rounded-circle mb-2"
+                style="width: 45px; height: 45px"
+              />
+
+              <a
+                href="#"
+                class="btn btn-outline-light btn-sm ms-auto rounded-pill px-5 py-3 fs-5 d-inline-block"
+                >And more
+                <i class="bi bi-arrow-up-right text-light"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 d-flex flex-column gap-3">
+          <div class="">
+            <div
+              class="p-4 card text-white"
+              style="background-color: #2563eb; border-radius: 25px"
+            >
+              <h5 class="fw-bold">Technologies</h5>
+              <p class="mt-3 pt-2">
+                Explore advanced machine learning, natural language processing,
+                AI-driven automation, and emerging cybersecurity applications.
+              </p>
+            </div>
+          </div>
+
+          <div class="">
+            <div
+              class="p-4 card text-dark"
+              style="background-color: #e5e7eb; border-radius: 25px"
+            >
+              <h5 class="fw-bold">Networking Opportunities</h5>
+              <p class="mt-3 pt-2">
+                Enjoy exclusive networking sessions, roundtables, and social
+                events to foster collaboration and spark new partnerships.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- AGENDA -->
+    <section class="container mt-5">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <h2 class="display-3 fw-bold text-white" style="letter-spacing: 1px">
+            AGENDA
+          </h2>
+        </div>
+        <div class="col-md-6 text-md-end mt-3 mt-md-0">
+          <p class="text-white-50 mb-0">
+            October 15–17, 2052 |
+            <br class="d-md-none" />
+            Horizon Convention Center, Amsterdam
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container mt-5 text-white">
+      <div class="p-5 rounded-4 h-100" style="background-color: #111">
+        <div class="row mb-5 pt-5">
+          <div class="col-md-4">
+            <h6 class="fw-bold display-5">
+              Day 1<br /><small class="text-white-50">09:00 - 19:00</small>
+            </h6>
+          </div>
+          <div class="col-md-8">
+            <h5 class="fw-semibold display-3">AI Innovations & Trends</h5>
+            <p class="text-white-50 fs-5">
+              The summit kicks off with a keynote, expert panels, and
+              discussions on AI’s impact, ethics, and automation. Hands-on
+              workshops and a networking event wrap up the day.
+            </p>
+          </div>
+        </div>
+
+        <div class="row mb-5">
+          <div class="col-md-4">
+            <h6 class="fw-bold display-5">
+              Day 2<br /><small class="text-white-50">09:00 - 20:00</small>
+            </h6>
+          </div>
+          <div class="col-md-8">
+            <h5 class="fw-semibold display-3">
+              AI Technologies & Applications
+            </h5>
+            <p class="text-white-50 fs-5">
+              Explore the latest in generative AI, robotics, and NLP, with
+              industry-led discussions and tech demos. A startup showcase and
+              investor insights highlight AI’s business potential.
+            </p>
+          </div>
+        </div>
+
+        <div class="row mb-4">
+          <div class="col-md-4">
+            <h6 class="fw-bold display-5">
+              Day 3<br /><small class="text-white-50">09:30 - 16:00</small>
+            </h6>
+          </div>
+          <div class="col-md-8">
+            <h5 class="fw-semibold display-3">Future of AI & Networking</h5>
+            <p class="text-white-50 fs-5">
+              Dive into AI’s long-term impact, attend expert-led workshops, and
+              watch the startup pitch competition. The event closes with a
+              visionary keynote and final networking sessions.
+            </p>
+          </div>
+        </div>
+
+        <div class="text-end mt-4">
+          <a
+            href="#"
+            class="btn px-5 py-2 text-white fs-4 mt-5 me-4 text-center"
+            style="
+              background: linear-gradient(to right, #3b82f6, #0147ff);
+              border-radius: 30px;
+            "
+          >
+            View detailed schedule
+            <i class="bi bi-arrow-up-right text-light"></i>
+          </a>
+        </div>
+        <img
+          class="img-fluid b-0 d-none d-sm-block"
+          src="assest/Mark.svg"
+          alt=""
+        />
+      </div>
+    </section>
+
+    <section class="container mt-5">
+      <div class="row mb-4 align-items-center">
+        <div class="col-md-6 text-center-sm">
+          <h2 class="display-3 fw-bold text-light">
+            KEYNOTE <br />
+            SPEAKERS
+          </h2>
+        </div>
+        <div class="col-md-6 text-md-end text-white">
+          <p class="mb-0">
+            Meet the industry leaders <br />
+            shaping the future of AI.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!--Img grid-->
+    <section class="container mt-5">
+      <div class="row g-4 d-flex justify-content-between">
+        <!-- Speaker 1 -->
+        <div class="col-md-3">
+          <div
+            class="card text-center p-3 h-100 d-flex flex-column justify-content-between"
+            id="img-grid1"
+          >
+            <h5 class="fw-bold fs-3">Dr. Emily Carter</h5>
+            <p class="text-muted bottom-3 pt-5">
+              Chief AI Scientist,<br />OpenAI
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <img
+            src="assest/box-1.svg"
+            class="img-fluid object-fit-cover h-100"
+            id="img-grid2"
+            alt="Speaker 2"
+          />
+        </div>
+
+        <div class="col-md-3">
+          <div
+            class="card text-center p-3 h-100 d-flex flex-column justify-content-between"
+            id="img-grid3"
+          >
+            <h5 class="fw-bold fs-3">Elon Park</h5>
+            <p class="text-muted pt-5">CTO, DeepMind</p>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <img
+            src="assest/box-2.svg"
+            class="img-fluid object-fit-cover h-100"
+            id="img-grid4"
+            alt="Speaker 4"
+          />
+        </div>
+      </div>
+      <div class="row g-4 pt-2">
+        <div class="col-md-3">
+          <img
+            src="assest/box-4.svg"
+            class="img-fluid object-fit-cover h-100"
+            id="img-grid5"
+            alt="Speaker 4"
+          />
+        </div>
+
+        <div class="col-md-3">
+          <div
+            class="card text-center p-3 h-100 d-flex flex-column justify-content-between"
+            id="img-grid6"
+          >
+            <h5 class="fw-bold fs-3">Laura Kim</h5>
+            <p class="text-muted pt-5">AI Policy Advisor,<br />EU Commission</p>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <img
+            src="assest/box-3.svg"
+            class="img-fluid h-100"
+            id="img-grid7"
+            alt="Speaker 6"
+          />
+        </div>
+
+        <div class="col-md-3">
+          <div
+            class="card text-center h-100 p-3 d-flex flex-column justify-content-between"
+            id="img-grid8"
+          >
+            <h5 class="fw-bold fs-3">Dr. Alan Foster</h5>
+            <p class="text-muted pt-5">Stanford AI Lab</p>
+          </div>
+        </div>
+      </div>
+      <a
+        href="#"
+        class="btn btn-outline-light btn-sm m-5 rounded-pill px-5 fs-2-lg p-4"
+        >And more <i class="bi bi-arrow-up-right text-light"></i>
+      </a>
+    </section>
+
+    <section class="container my-5 text-white">
+      <div class="row mb-5 d-flex justify-content-between">
+        <div class="col-md-6">
+          <h2 class="display-1 fw-semibold">WHY ATTEND?</h2>
+        </div>
+        <div class="col-md-6">
+          <p class="text-light text-md-end">
+            Discover why Next-Gen AI <br />Summit is the must-attend event
+            <br />for AI professionals, innovators,<br />
+            and industry leaders.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature Cards -->
+    <section class="container mt-5">
+      <div class="row g-4">
+        <div class="col-md-6 numberss">
+          <div class="card rounded-4 p-4 h-100 position-relative" id="card1">
+            <h6 class="text-uppercase text-light fs-4 pb-5">
+              Cutting-Edge Insights
+            </h6>
+            <span
+              class="position-absolute bottom-0 left-0 me-3 mb-3 display-2 fw-bold text-start"
+              id="spn1"
+              >01</span
+            >
+
+            <p class="mb-0 text-light text-end fs-5">
+              Gain firsthand knowledge <br />
+              from top AI experts and <br />
+              pioneers shaping the <br />
+              industry.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 numberss">
+          <div class="card p-4 h-100 position-relative" id="card2">
+            <span
+              class="position-absolute bottom-0 left-0 me-3 mb-3 display-2 fw-bold text-start"
+              id="spn2"
+              >02</span
+            >
+            <h6 class="text-uppercase text-light fs-4 text-end pb-5">
+              Hands-On Learning
+            </h6>
+            <p class="mb-0 text-light text-end fs-5">
+              Participate in interactive <br />
+              workshops, live demos, and <br />
+              deep-dive sessions to <br />
+              sharpen your skills.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="row mt-2">
+        <div class="col-md-6 numberss">
+          <div class="card bg-secondary p-4 h-100 position-relative" id="card3">
+            <span
+              class="position-absolute bottom-0 end-0 me-3 mb-3 display-2 fw-bold"
+              id="spn3"
+              >03</span
+            >
+            <h6 class="text-uppercase text-light fs-4 pb-5">
+              Exclusive Networking
+            </h6>
+            <p class="mb-0 text-light fs-5">
+              Connect with AI leaders, <br />
+              investors, startups, and <br />fellow professionals at <br />
+              curated networking events.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 mt-2">
+          <div class="card p-4 h-100 position-relative" id="card4">
+            <span
+              class="position-absolute bottom-0 end-0 me-3 mb-3 display-2 fw-bold"
+              id="spn4"
+              >04</span
+            >
+            <h6 class="text-uppercase text-light fs-4 text-end pb-5">
+              Innovation Showcase
+            </h6>
+            <p class="mb-0 text-light fs-5">
+              Explore groundbreaking AI <br />
+              solutions, from emerging <br />startups to tech giants <br />
+              redefining the future.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Attendees Say-->
+
+    <section class="container my-5 text-white">
+      <div class="row mb-5 d-flex justify-content-between">
+        <div class="col-md-10">
+          <h2 class="display-3 fw-semibold">What Past Attendees Say</h2>
+        </div>
+        <div class="col-md-2">
+          <div class="text-light text-md-end d-flex g-3">
+            <!-- <div class="img1">
+              <img src="assest/Rectangle 141.svg" alt="" />
+            </div> -->
+
+            <div
+              class="bg-white d-inline-block rounded-circle text-center mb-3"
+              style="
+                width: 70px;
+                height: 70px;
+                color: #2563eb;
+                line-height: 70px;
+              "
+            >
+              <i class="bi bi-arrow-left text-dark fs-3"></i>
+            </div>
+
+            <!-- <div class="img2">
+              <img src="assest/Rectangle 142.svg" alt="" />
+            </div> -->
+            <div
+              class="bg-dark d-inline-block rounded-circle text-center mb-3"
+              style="width: 70px; height: 70px; color: #fff; line-height: 70px"
+            >
+              <i class="bi bi-arrow-right text-light fs-3"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--the three card-->
+
+    <section class="container">
+      <div class="row g-2 justify-content-center">
+        <div
+          class="col-md-4 mb-3"
+          id="abd1"
+          style="background-color: #1a1a1a89"
+        >
+          <div class="testimonial-card dark text-light px-3 px-sm-5">
+            <h6 class="text-uppercase fs-2 p-4">Game-changing insights</h6>
+            <p class="fs-5 pb-5">
+              “This summit opened my eyes to the future of AI and how it will
+              shape industries.”
+            </p>
+            <div class="author fs-4 mb-5 ms-md-5">
+              <img src="assest/Group 10.svg" alt="" />
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="col-md-4 mb-3 bg-primary"
+          id="abd2"
+          style="background-color: #0147ff"
+        >
+          <div class="testimonial-card light">
+            <h6 class="text-uppercase fs-2 p-5">THE BEST AI EVENT!</h6>
+            <p class="fs-5 pb-5">
+              “From hands-on workshops to visionary talks, this summit is a
+              must-attend for AI professionals.”
+            </p>
+            <div class="author fs-4 mb-5 ms-md-5">
+              <img src="assest/Group 11.svg" alt="author" />
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-3" id="abd2" style="background-color: #dedee0">
+          <div class="testimonial-card light">
+            <h6 class="text-uppercase fs-2 p-4">Unmatched Opportunities</h6>
+            <p class="fs-5 pb-5">
+              “From hands-on workshops to visionary talks, this summit is a
+              must-attend for AI professionals.”
+            </p>
+            <div class="author fs-4 mb-5 ms-md-5">
+              <img src="assest/Group 11.svg" alt="author" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container my-5 text-white">
+      <div class="row mb-5 d-flex justify-content-between">
+        <div class="col-md-6">
+          <h2 class="display-1 fw-semibold">REGISTER NOW</h2>
+        </div>
+        <div class="col-md-6">
+          <p class="text-light text-md-end">
+            Secure your spot at the Next-Gen <br />
+            AI Summit 2052 and join the <br />
+            future of AI innovation.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!--timer section-->
+    <section class="container">
+      <div
+        class="container p-4 position-relative rounded-4"
+        style="background-color: #1a1a1a"
+      >
+        <div class="text-light pt-5 fs-4 text-sm-center">
+          Early Bird Pricing Ends In:
+        </div>
+
+        <div class="row align-items-center">
+          <div id="timer" class="col-lg-7">
+            <h1 class="fw-semibold text-white px-5 pb-5">12:05:30</h1>
+          </div>
+          <div
+            class="col-lg-3 d-none position-absolute d-lg-block bottom-0 end-0"
+          >
+            <img
+              src="assest/circle.svg"
+              alt=""
+              class="img-fluid"
+              style="max-height: 350px"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--cards-->
+
+    <section class="py-5" style="background-color: #000; color: #fff">
+      <div class="container">
+        <h2 class="text-white mb-5 fw-bold display-3">Ticket Options</h2>
+        <div class="row g-4 justify-content-center py-3">
+          <div class="col-md-4">
+            <div
+              class="card text-white h-100"
+              style="background-color: #0050ff; border-radius: 20px"
+            >
+              <div class="card-body text-center">
+                <h5 class="card-title text-uppercase fs-3 pt-5">
+                  Early Bird Pass
+                </h5>
+                <p class="card-text small fs-4 pt-3">Limited time offer!</p>
+                <h3 class="mt-4 display-3 py-4">€299</h3>
+                <a
+                  href="#"
+                  class="btn btn-light text-dark rounded-pill fw-semibold fs-4 mb-3"
+                >
+                  Get your ticket ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div
+              class="card text-white h-100"
+              style="
+                background-color: #000;
+                border: 1px solid #555;
+                border-radius: 20px;
+              "
+            >
+              <div class="card-body text-center">
+                <h5 class="card-title text-uppercase fs-3 pt-5">
+                  Standard Pass
+                </h5>
+                <p class="text-dark pt-3">Standard Pass</p>
+                <h3 class="my-4 display-3 py-4">€399</h3>
+                <a
+                  href="#"
+                  class="btn btn-primary rounded-pill fw-semibold fs-4 mb-3"
+                  style="
+                    background: linear-gradient(to right, #003cff, #001eff);
+                    border: none;
+                  "
+                >
+                  Get your ticket ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div
+              class="card text-white h-100"
+              style="
+                background-color: #000;
+                border: 1px solid #555;
+                border-radius: 20px;
+              "
+            >
+              <div class="card-body text-center">
+                <h5 class="card-title text-uppercase fs-3 pt-5">
+                  VIP Experience
+                </h5>
+                <p class="card-text small fs-4 pt-1">
+                  Includes exclusive speaker<br />meetups & front-row seating
+                </p>
+                <h3 class="my-4 display-3 py-2">€699</h3>
+                <a
+                  href="#"
+                  class="btn btn-primary rounded-pill fw-semibold fs-4 mb-3"
+                  style="
+                    background: linear-gradient(to right, #003cff, #001eff);
+                    border: none;
+                  "
+                >
+                  Get your ticket ↗
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section mt-5">
+      <div
+        class="container contact-box mt-3 p-5"
+        id="boxx"
+        style="background-color: #111"
+      >
+        <div class="row g-1 d-flex justify-content-between">
+          <!-- Left Section -->
+          <div class="col-lg-6 text-light">
+            <h2 class="mb-3 display-3">
+              We’re Here To <br />
+              Connect And <br />
+              Assist You
+            </h2>
+            <p class="mb-4 fs-4">
+              Have questions about the summit? Need help with registration or
+              travel? Our team is ready to assist you.
+            </p>
+
+            <div class="space d-flex justify-content-between">
+              <div class="left">
+                <div class="mb-3">
+                  <h6 class="text-uppercase fs-3">Contact Us</h6>
+                  <p class="fs-5">+31 20 123 4567</p>
+                </div>
+
+                <div class="mb-3">
+                  <h6 class="text-uppercase fs-3">Email</h6>
+                  <p class="fs-5">info@nexus.com</p>
+                </div>
+              </div>
+              <div class="right">
+                <div class="mb-3 ps-3">
+                  <h6 class="text-uppercase fs-3">Event Location</h6>
+                  <p class="fs-5">
+                    Horizon Convention Center<br />Amsterdam, Netherlands
+                  </p>
+                </div>
+
+                <div class="social-icons fs-3">
+                  <a href="#"><i class="bi bi-facebook text-light"></i></a>
+                  <a href="#"><i class="bi bi-linkedin text-light"></i></a>
+                  <a href="#"><i class="bi bi-instagram text-light"></i></a>
+                  <a href="#"><i class="bi bi-youtube text-light"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="col-md-6 bg-light rounded-5 pt-5 px-4">
+            <div class="mb-3">
+              <h3 class="display-4 text-dark ms-2">Get in touch</h3>
+              <p class="fs-5 text-dark ms-2">
+                Reach out with inquiries about tickets, <br />
+                partnerships, or event details.
+              </p>
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Name"
+                required
+              />
+            </div>
+            <div class="mb-3">
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Email"
+                required
+              />
+            </div>
+            <div class="mb-3">
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Subject"
+                required
+              />
+            </div>
+            <div class="mb-3">
+              <textarea
+                class="form-control"
+                rows="3"
+                placeholder="Message"
+                required
+              ></textarea>
+            </div>
+            <button class="btn btn-primary fs-4 rounded-pill mb-3 ms-4">
+              Send message
+            </button>
+          </form>
+        </div>
+
+        <!-- Map -->
+        <div class="row mt-5">
+          <div class="col-12">
+            <div class="map pb-3 ps-lg-4">
+              <img class="img-fluid" src="assest/2980199 1.svg" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="text-dark py-5">
+      <div class="container">
+        <div class="row g-1 py-3">
+          <!-- Left side footer -->
+          <div class="col-md-6 bg-light py-3" id="foot">
+            <h5 class="fw-bold display-6">Next-Gen AI Summit 2052</h5>
+            <div class="row mt-3">
+              <div class="col-6">
+                <ul class="list-unstyled fs-5">
+                  <li>
+                    <a href="#" class="text-dark text-decoration-none"
+                      >Agenda</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#" class="text-dark text-decoration-none"
+                      >Speakers</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#" class="text-dark text-decoration-none"
+                      >Register</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#" class="text-dark text-decoration-none">Venue</a>
+                  </li>
+                  <li>
+                    <a href="#" class="text-dark text-decoration-none">FAQ</a>
+                  </li>
+                </ul>
+              </div>
+              <div class="col-6">
+                <ul class="list-unstyled fs-5">
+                  <li>
+                    <a href="#" class="text-dark text-decoration-none"
+                      >Terms & Conditions</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#" class="text-dark text-decoration-none"
+                      >Privacy Policy</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#" class="text-dark text-decoration-none"
+                      >Cookie Policy</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <p class="mt-4 small fs-3 text-secondary">
+              © 2052 Next-Gen AI Summit. All rights reserved.
+            </p>
+          </div>
+
+          <!-- Stay Updated Form -->
+          <div class="col-md-6" id="footer-gap">
+            <div class="bg-primary text-white p-4 py-3" id="foot2">
+              <h6 class="fs-2">STAY UPDATED</h6>
+              <p class="fs-4">
+                Subscribe for event updates & exclusive content.
+              </p>
+              <form>
+                <div class="mb-3 pt-3">
+                  <input
+                    type="email"
+                    class="form-control p-2 pt-3 pb-3"
+                    placeholder="Email"
+                  />
+                </div>
+                <button
+                  type="submit"
+                  class="btn btn-light py-3 px-5 fs-5 text-center"
+                  id="border-r"
+                >
+                  Stay updated
+                </button>
+              </form>
+              <div class="mt-3 pt-4">
+                <h6 class="text-white pt-3 fs-3">FOLLOW US</h6>
+                <div class="d-flex gap-3 mt-2 fs-1 pt-3">
+                  <a href="#" class="text-white"
+                    ><i class="bi bi-facebook"></i
+                  ></a>
+                  <a href="#" class="text-white"
+                    ><i class="bi bi-linkedin"></i
+                  ></a>
+                  <a href="#" class="text-white"
+                    ><i class="bi bi-instagram"></i
+                  ></a>
+                  <a href="#" class="text-white"
+                    ><i class="bi bi-youtube"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
